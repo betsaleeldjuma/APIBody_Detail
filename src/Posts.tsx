@@ -1,6 +1,6 @@
 import List from "./List"
 
-const Banner = () => {
+const Posts = () => {
   return (
     <div className="flex flex-col gap-8 p-5">
       <div className="flex items-center justify-between p-5">
@@ -12,4 +12,4 @@ const Banner = () => {
   )
 }
 
-export default Banner
+export default Posts
