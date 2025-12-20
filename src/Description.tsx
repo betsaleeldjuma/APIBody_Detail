@@ -15,7 +15,7 @@ const fetchData = async (id: number) => {
 }
 
 const Description = () => {
-    const id = useParams<{id: string}>();
+    const { id } = useParams<{ id: string }>();
     const idPost = id ? Number(id) : undefined;
 
     const {data, error, isLoading} = useQuery<Post>({queryKey: ['posts', idPost], queryFn: () => fetchData(idPost!), enabled: !!idPost})
@@ -25,9 +25,9 @@ const Description = () => {
     if(!data) return <p className="text-[#E3E3E3]">No items found</p>
 
   return (
-    <div>        
-        <h1>{data.title}</h1>
-        <p>{data.body}</p>
+    <div className="flex flex-col justify-center items-center bg-[#234C6A] gap-8 p-10 h-screen">        
+        <h1 className="text-4xl font-extrabold text-[#E3E3E3] uppercase text-center">{data.title}</h1>
+        <p className="text-5xl">{data.body}</p>
     </div>
   )
 }
