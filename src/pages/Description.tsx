@@ -1,6 +1,8 @@
 import { useQuery } from "@tanstack/react-query"
 import axios from "axios"
 import { useParams } from "react-router-dom"
+import Header from "../components/Header"
+import Footer from "../components/Footer"
 
 interface Post {
     id: number,
@@ -25,9 +27,13 @@ const Description = () => {
     if(!data) return <p className="text-[#E3E3E3]">No items found</p>
 
   return (
-    <div className="flex flex-col justify-center items-center bg-[#234C6A] gap-8 p-10 h-screen">        
-        <h1 className="text-4xl font-extrabold text-[#E3E3E3] uppercase text-center">{data.title}</h1>
-        <p className="text-5xl">{data.body}</p>
+    <div>     
+        <Header />
+        <div className="flex flex-col justify-center items-center bg-[#234C6A] gap-8 p-10 h-screen">
+          <h1 className="text-4xl font-extrabold text-[#E3E3E3] uppercase text-center">{data.title}</h1>
+          <p className="text-5xl">{data.body}</p>
+        </div>  
+        <Footer /> 
     </div>
   )
 }

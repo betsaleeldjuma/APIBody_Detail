@@ -1,6 +1,6 @@
 import { Navigate, Route, Routes } from "react-router-dom"
-import Posts from './Posts'
-import Description from "./Description"
+import Posts from './pages/Posts'
+import Description from "./pages/Description"
 
 const App = () => {
   return (
