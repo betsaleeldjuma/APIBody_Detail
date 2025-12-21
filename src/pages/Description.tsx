@@ -30,8 +30,8 @@ const Description = () => {
     <div>     
         <Header />
         <div className="flex flex-col justify-center items-center bg-[#234C6A] gap-8 p-10 h-screen">
-          <h1 className="text-4xl font-extrabold text-[#E3E3E3] uppercase text-center">{data.title}</h1>
-          <p className="text-5xl">{data.body}</p>
+          <h1 className="text-2xl lg:text-4xl font-extrabold text-[#E3E3E3] uppercase text-center">{data.title}</h1>
+          <p className="text-4xl lg:text-5xl">{data.body}</p>
         </div>  
         <Footer /> 
     </div>
